@@ -1,0 +1,52 @@
+[
+  {
+    "name": "WA",
+    "capacity": "71% CAPACITY",
+    "oor": "OOR: 0 rooms",
+    "floors": [
+      { "floor": "Ground Floor (GF)", "pax": 443, "rooms": 108, "vacant": 18 },
+      { "floor": "First Floor (FF)",  "pax": 493, "rooms": 103, "vacant": 25 },
+      { "floor": "Second Floor (SF)", "pax": 285, "rooms": 59,  "vacant": 67 }
+    ]
+  },
+  {
+    "name": "WB",
+    "capacity": "72% CAPACITY",
+    "oor": "OOR: 25 room",
+    "floors": [
+      { "floor": "Ground Floor (GF)", "pax": 571, "rooms": 106, "vacant": 20 },
+      { "floor": "First Floor (FF)",  "pax": 588, "rooms": 124, "vacant": 2  },
+      { "floor": "Second Floor (SF)", "pax": 211, "rooms": 43,  "vacant": 83 }
+    ]
+  },
+  {
+    "name": "Senior",
+    "capacity": "62% CAPACITY",
+    "oor": "OOR: 1 rooms",
+    "floors": [
+      { "floor": "Ground Floor (GF)", "pax": 9,  "rooms": 9,  "vacant": 7 },
+      { "floor": "First Floor (FF)",  "pax": 15, "rooms": 9,  "vacant": 7 },
+      { "floor": "Second Floor (SF)", "pax": 17, "rooms": 12, "vacant": 4 }
+    ]
+  },
+  {
+    "name": "Junior",
+    "capacity": "88% CAPACITY",
+    "oor": "OOR: 0 room",
+    "floors": [
+      { "floor": "Ground Floor (GF)", "pax": 44, "rooms": 24, "vacant": 2 },
+      { "floor": "First Floor (FF)",  "pax": 41, "rooms": 24, "vacant": 2 },
+      { "floor": "Second Floor (SF)", "pax": 37, "rooms": 21, "vacant": 5 }
+    ]
+  },
+  {
+    "name": "Staff",
+    "capacity": "74% CAPACITY",
+    "oor": "OOR: 0 rooms",
+    "floors": [
+      { "floor": "Ground Floor (GF)", "pax": 54, "rooms": 22, "vacant": 4  },
+      { "floor": "First Floor (FF)",  "pax": 51, "rooms": 22, "vacant": 4  },
+      { "floor": "Second Floor (SF)", "pax": 25, "rooms": 14, "vacant": 12 }
+    ]
+  }
+]

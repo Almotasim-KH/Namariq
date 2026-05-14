@@ -1,0 +1,11 @@
+[
+  { "room": "WA-F-025", "name": "Ahmad Khaliil",   "rate": 31.62, "company": "BUJV",           "cat": "WRK" },
+  { "room": "WA-G-085", "name": "Sarah Jenkins",   "rate": 31.62, "company": "BUJV",           "cat": "WRK" },
+  { "room": "SR-F-012", "name": "Michael Chen",    "rate": 255.5, "company": "Aramco",         "cat": "SR"  },
+  { "room": "WB-S-123", "name": "David Smith",     "rate": 27.72, "company": "Tariq Aljafari", "cat": "WRK" },
+  { "room": "S2-G-006", "name": "Pasad Kumar",     "rate": 31.62, "company": "BUJV",           "cat": "JR"  },
+  { "room": "WA-F-075", "name": "Mohammed ALkhair","rate": 34.5,  "company": "Alkharafi",      "cat": "WRK" },
+  { "room": "WB-F-073", "name": "Gafar Ali",       "rate": 46,    "company": "Petrojet",       "cat": "WRK" },
+  { "room": "WA-S-098", "name": "Sadeg Pashad",    "rate": 46,    "company": "Petrojet",       "cat": "WRK" },
+  { "room": "WB-F-033", "name": "Redenra kumar",   "rate": 46,    "company": "Petrojet",       "cat": "WRK" }
+]

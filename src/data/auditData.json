@@ -1,0 +1,11 @@
+[
+  { "room": "SR-F-015", "name": "Ahmad Al-Fayed",  "id": "1105996587", "company": "GS",             "rate": 255,    "status": "In"  },
+  { "room": "WB-F-032", "name": "Sarah Jenkins",   "id": "220587469",  "company": "Tariq Aljafari", "rate": 29.62,  "status": "Out" },
+  { "room": "SR-G-009", "name": "Mohammed Tariq",  "id": "245868442",  "company": "Aramco",         "rate": 250,    "status": "In"  },
+  { "room": "WB-F-022", "name": "Corporate Block", "id": "225874587",  "company": "SSEM",           "rate": 31.62,  "status": "In"  },
+  { "room": "WA-G-054", "name": "Elena Rodriguez", "id": "220523698",  "company": "BUJV",           "rate": 31.62,  "status": "Out" },
+  { "room": "WA-F-101", "name": "Khalid Hassan",   "id": "110774221",  "company": "BUJV",           "rate": 31.62,  "status": "In"  },
+  { "room": "SR-S-004", "name": "Layla Mansour",   "id": "203998874",  "company": "Aramco",         "rate": 255,    "status": "Out" },
+  { "room": "WB-G-018", "name": "Vikram Patel",    "id": "224556810",  "company": "Petrojet",       "rate": 46,     "status": "In"  },
+  { "room": "WA-S-077", "name": "Omar Saleh",      "id": "215667321",  "company": "Alkharafi",      "rate": 34.5,   "status": "Out" }
+]
