@@ -5,5 +5,6 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
+  base: '/Namariq/',
   server: { port: 5173 },
 });
